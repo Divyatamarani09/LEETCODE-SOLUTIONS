@@ -97,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0185-department-top-three-salaries](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0196-delete-duplicate-emails](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0197-rising-temperature/) | Easy |
+| [0262-trips-and-users](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0262-trips-and-users/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
