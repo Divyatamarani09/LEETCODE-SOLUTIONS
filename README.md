@@ -356,6 +356,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0240-search-a-2d-matrix-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0275-h-index-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0275-h-index-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0278-first-bad-version/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,4 +471,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0274-h-index](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0274-h-index/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
