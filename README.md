@@ -58,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -288,6 +291,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0274-h-index](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0274-h-index/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -427,6 +431,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
