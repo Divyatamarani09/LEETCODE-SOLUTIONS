@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0289-game-of-life](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0289-game-of-life/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0304-range-sum-query-2d-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -305,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0221-maximal-square](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0221-maximal-square/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0289-game-of-life](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0289-game-of-life/) | Medium |
+| [0304-range-sum-query-2d-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Floyd's Cycle Finding Algorithm
@@ -386,6 +388,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0295-find-median-from-data-stream](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0304-range-sum-query-2d-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -409,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0209-minimum-size-subarray-sum](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0304-range-sum-query-2d-immutable](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
