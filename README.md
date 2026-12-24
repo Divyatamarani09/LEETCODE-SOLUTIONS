@@ -221,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 | [0282-expression-add-operators](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0282-expression-add-operators/) | Hard |
 | [0292-nim-game](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -537,6 +538,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
