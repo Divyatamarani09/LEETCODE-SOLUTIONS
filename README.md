@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0299-bulls-and-cows](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0299-bulls-and-cows/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0306-additive-number](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0306-additive-number/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -422,6 +423,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [0282-expression-add-operators](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0282-expression-add-operators/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0306-additive-number](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0306-additive-number/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
