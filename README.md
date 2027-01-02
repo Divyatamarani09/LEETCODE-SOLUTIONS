@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0354-russian-doll-envelopes](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -217,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0337-house-robber-iii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 | [0338-counting-bits](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0338-counting-bits/) | Easy |
 | [0343-integer-break](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0343-integer-break/) | Medium |
+| [0354-russian-doll-envelopes](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -434,6 +436,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0354-russian-doll-envelopes](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -531,6 +534,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0349-intersection-of-two-arrays](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
+| [0354-russian-doll-envelopes](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0354-russian-doll-envelopes/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -733,6 +737,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0354-russian-doll-envelopes](https://github.com/Divyatamarani09/LEETCODE-SOLUTIONS/tree/main/0354-russian-doll-envelopes/) | Hard |
 ## Sqrt Decomposition
 | Problem Name | Difficulty |
 | ------- | ------- |
